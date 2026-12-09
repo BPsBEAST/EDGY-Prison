@@ -1,5 +1,5 @@
 // Sandbox progression: all items and rewards are fictional in-game abstractions.
-export const items={book:'Livro',snack:'Lanche',cloth:'Tecido',dye:'Tinta',badge:'Emblema personalizado',ticket:'Ficha de recreio'};
+export const items={book:'Livro',snack:'Lanche',cloth:'Tecido',dye:'Tinta',badge:'Emblema personalizado',ticket:'Ficha de recreio',journal:'Diário ilustrado',kit:'Kit de desporto'};
 export const people=[
  {id:'leo',name:'Léo',x:3,z:3,role:'Recluso',task:'Traz-me um livro da biblioteca.',item:'book',reward:20},
  {id:'max',name:'Max',x:8,z:17,role:'Recluso',task:'Preciso de um emblema para a equipa.',item:'badge',reward:35},
