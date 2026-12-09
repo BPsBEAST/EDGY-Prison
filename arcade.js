@@ -20,6 +20,6 @@ export function drawMinimap(canvas,map,W,H,player,targets,found){
  const ctx=canvas.getContext('2d'),w=canvas.width,h=canvas.height,scale=Math.min(w/W,h/H),ox=(w-W*scale)/2,oy=(h-H*scale)/2;
  ctx.fillStyle='#111923';ctx.fillRect(0,0,w,h);
  for(let z=0;z<H;z++)for(let x=0;x<W;x++){ctx.fillStyle=map[z][x]==='#'?'#77818d':'#344150';ctx.fillRect(ox+x*scale,oy+z*scale,scale-.35,scale-.35)}
- for(const [id,p] of Object.entries(targets)){if(found.includes(id))continue;ctx.fillStyle=id==='E'?'#6ce0ab':'#ee92be';ctx.beginPath();ctx.arc(ox+(p[0]+.5)*scale,oy+(p[1]+.5)*scale,scale*.65,0,Math.PI*2);ctx.fill()}
+ for(const [id,p] of Object.entries(targets)){if(found.includes(id))continue;ctx.fillStyle=id==='E'?'#6ce0ab':['leo','max','rui'].includes(id)?'#f7ce7c':['A','B','C'].includes(id)?'#ee92be':'#78cad8';ctx.beginPath();ctx.arc(ox+(p[0]+.5)*scale,oy+(p[1]+.5)*scale,scale*.65,0,Math.PI*2);ctx.fill()}
  ctx.fillStyle='#fff0c8';ctx.beginPath();ctx.arc(ox+(player[0]+.5)*scale,oy+(player[1]+.5)*scale,scale*.72,0,Math.PI*2);ctx.fill();
 }
